@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Bem vindo ao Jogo da Forca</h1>
+
+        <svg class="forca" viewBox="0 0 200 250" xmlns="http://www.w3.org/2000/svg" aria-label="Boneco da forca">
+            
+            <g class="estrutura">
+                <line x1="20" y1="230" x2="120" y2="230" />
+                <line x1="50" y1="230" x2="50" y2="20" />
+                <line x1="50" y1="20" x2="140" y2="20" />
+                <line x1="140" y1="20" x2="140" y2="50" />
+            </g>
+
+            <g class="boneco">
+                <circle class="parte" cx="140" cy="70" r="20" />
+                <line class="parte" x1="140" y1="90" x2="140" y2="150" />
+                <line class="parte" x1="140" y1="105" x2="115" y2="130" />
+                <line class="parte" x1="140" y1="105" x2="165" y2="130" />
+                <line class="parte" x1="140" y1="150" x2="118" y2="190" />
+                <line class="parte" x1="140" y1="150" x2="162" y2="190" />
+            </g>
+        </svg>
+
+        <p class="palavra">Palavra: <strong id="palavra"></strong></p>
+        <p>Vidas: <span id="vidas">6</span></p>
+        <p>Letras Inválidas: <span id="descartados"></span></p>
+
+        <div class="entrada">
+            <input type="text" id="campo-digito" placeholder="Digite a Letra" maxlength="1" autocomplete="off">
+            <button id="btn-testar">Verificar Letra</button>
+        </div>
+
+        <div id="status"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
