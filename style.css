@@ -148,3 +148,15 @@ input:disabled {
     margin-top: 18px;
     font-size: 1.05rem;
 }
+
+.reiniciar {
+    margin-top: 18px;
+    background: transparent;
+    border: 2px solid #64b5f6;
+    color: #82d4ff;
+}
+
+.reiniciar:hover:not(:disabled) {
+    background: #64b5f6;
+    color: #0a2540;
+}

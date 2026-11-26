@@ -74,3 +74,9 @@ function testarCodigo() {
         CampoDigito.disabled = true;
     }
 }
+
+let btnReiniciar = document.querySelector("#btn-reiniciar");
+
+btnReiniciar.addEventListener("click", function () {
+    location.reload();
+});
